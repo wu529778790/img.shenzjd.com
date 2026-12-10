@@ -2,7 +2,7 @@
   "owner": "wu529778790",
   "repo": "img.shenzjd.com",
   "branch": "main",
-  "directory": "",
+  "directory": "blog",
   "compressionEnabled": false,
   "compressionQuality": 80,
   "watermarkEnabled": false,
@@ -20,6 +20,6 @@
   "duplicateStrategy": "rename",
   "configPath": ".img.shenzjd.com/config.json",
   "autoSync": true,
-  "lastSyncAt": "2026-11-25T00:56:39.516Z",
-  "sha": "fe524b0935b4dd6ba3d8608e6f94b90020b79c4a"
+  "lastSyncAt": "2026-11-25T01:03:57.881Z",
+  "sha": "4a6069a47df5a772fdb61503c84d9431d9f042fb"
 }
