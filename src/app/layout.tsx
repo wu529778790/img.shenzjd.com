@@ -54,6 +54,12 @@ export default function RootLayout({
         <Script src="https://unpkg.com/wx-auth-sdk@latest/dist/wx-auth.umd.js" />
         {/* floating-qr 公众号/小程序浮窗（web component 自动注入，无需额外标签） */}
         <Script src="https://unpkg.com/@wu529778790/floating-qr@latest/dist/floating-qr.wc.js" />
+        {/* 自建 Umami 统计（analytics.shenzjd.com） */}
+        <Script
+          src="https://analytics.shenzjd.com/script.js"
+          data-website-id="5a8b8dba-8a5b-4ead-8957-345d063b37ae"
+          data-domains="img.shenzjd.com"
+        />
         <ThemeProvider />
         <OfflineIndicator />
         <ReactQueryProvider>
